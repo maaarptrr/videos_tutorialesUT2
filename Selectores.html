@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores</title>
+    <style>
+        h1 {font-size: 3em;text-align: center; color: orange;font-family: Arial, Helvetica, sans-serif;}
+        h3 {color:blue;font-style: italic;}
+        #anuncio {border: 2px solid red; border-radius: 5px; text-align: center; background-color: azure;font-weight: bold;}
+        .leermas {background-color: blue; color: white;}
+        h2,p {font-family: monospace;} 
+        p a {background-color: yellow; color: black;} 
+        .importante {background-color: orange; color: red; font-weight: bold;}
+    </style>
+    
+</head>
+<body>
+    <h1>El Periódico de Alcázar</h1>
+    <h2>La actualidad de tu pueblo</h2>
+    <p id="anuncio">Suscríbete ahora y ahorra un 20%</p>
+
+    <h3>Actualidad</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum consequatur fugit fugiat debitis, asperiores, illo rerum autem quasi suscipit illum nulla! Rem provident incidunt corrupti hic dicta neque ipsa fugit?
+    <a href="noticia.html">Ir a la noticia</a>
+    </p>
+    <p class="leermas">Leer más...</p>
+
+    <h3>Política</h3>
+    <a href="noticia.html">Ir a la noticia</a>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum consequatur fugit fugiat debitis, asperiores, illo rerum autem quasi suscipit illum nulla! Rem provident incidunt corrupti hic dicta neque ipsa fugit?</p>
+    <p class="leermas importante">Leer más...</p>
+
+    <!--Se puede aplicar más de una clase a un elemento, separando los nombres de las clases con un espacio. En este caso, el párrafo tiene las clases "leermas" e "importante", por lo que se aplican los estilos de ambas clases. Si tienen propiedades en común, se aplicará la última que se haya definido en el CSS.-->
+
+    <h3>Deportes</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum consequatur fugit fugiat debitis, asperiores, illo rerum autem quasi suscipit illum nulla! Rem provident incidunt corrupti hic dicta neque ipsa fugit?</p>
+    <p class="leermas">Leer más...</p>
+
+    <!--Si hay 2 selectores separados por una coma, se aplican los estilos a ambos selectores. En este caso (h2, p), se aplica la fuente monospace a los h2 y a los párrafos.
+    Si hay 2 selectores separados por un espacio, se seleccionan los elementos que están dentro del primer selector. En este caso (p a), selecciona los enlaces que están dentro de los párrafos.-->
+
+</body>
+</html>
